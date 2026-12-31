@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!bloom_financial_news/
+!bloom_financial_news/**
+**/__pycache__/
+**/*.pyc
