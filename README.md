@@ -41,7 +41,7 @@ console.log(summarize(records));
 
 ## Real data
 
-`collect.mjs` reads the official feeds of the Press Information Bureau, the Reserve Bank of India and SEBI. It keeps headlines, dates and links, and leaves the full text with the publisher. On 1 January 2027 the SEBI feed worked, the Reserve Bank feed address (still the one listed on its website) answered with an error, and the Press Information Bureau feed had not been tested. A feed that fails is reported and does not stop the others. News agencies and newspapers need their own licence.
+`collect.mjs` reads the official feeds of the Press Information Bureau, the Reserve Bank of India and SEBI. It keeps headlines, dates and links, and leaves the full text with the publisher. On 1 January 2027 the SEBI feed and both Press Information Bureau feeds (English and Hindi) worked. The Reserve Bank feed address, still the one listed on its website, answered with an error. A feed that fails is reported and does not stop the others. News agencies and newspapers need their own licence.
 
 Fetch from a public source into a running live service:
 

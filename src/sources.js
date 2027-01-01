@@ -52,7 +52,8 @@ const feed = (id, name, publisher, url, terms) => ({ id, name, terms, minMinutes
 
 /** Headlines, dates and links only. Full text stays with the publisher. */
 export const SOURCES = [
-  feed("pib", "Press Information Bureau", "Press Information Bureau", "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "Government press releases. They may be reproduced free of charge if they are accurate and the source is named."),
+  feed("pib", "Press Information Bureau", "Press Information Bureau", "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&reg=3", "Government press releases. They may be reproduced free of charge if they are accurate and the source is named. The feed has no dates, so a story gets the time it was first seen."),
+  feed("pib-hindi", "Press Information Bureau, Hindi", "Press Information Bureau", "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&reg=48", "Government press releases. They may be reproduced free of charge if they are accurate and the source is named. The feed has no dates, so a story gets the time it was first seen."),
   feed("rbi", "Reserve Bank of India press releases", "Reserve Bank of India", "https://rbi.org.in/pressreleases_rss.xml", "Official feed, listed at https://www.rbi.org.in/rss. It answered with an error on 1 January 2027, after the bank changed its website. This function keeps headlines and links."),
   feed("sebi", "SEBI updates", "SEBI", "https://www.sebi.gov.in/sebirss.xml", "Official feed. SEBI allows links without permission and asks for permission by email before its text is reproduced, so only headlines and links are kept."),
 ];
