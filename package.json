@@ -1,0 +1,18 @@
+{
+  "name": "bloom-financial-news",
+  "version": "2.0.0",
+  "description": "Indian market, policy and company news in one searchable list, in English and Indian languages.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./import": "./src/import.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  }
+}
